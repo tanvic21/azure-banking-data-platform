@@ -328,14 +328,7 @@ Through this project, the following concepts were applied:
 - Add automated monitoring and alerting.
 - Extend the platform to process larger banking datasets.
 
-## 11. Contributors
 
-This project was collaboratively developed by:
-
-- **[Your Name]** – [GitHub Profile]
-- **[Friend's Name]** – [GitHub Profile]
-
-Both contributors collaborated on the development and implementation of the project.
 
 ---
 
